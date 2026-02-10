@@ -1,0 +1,138 @@
+{
+  "app": {
+    "title": "Home Maintenance Manager",
+    "tagline": "Stay on top of your home, vehicles, and life admin"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "history": "History",
+    "settings": "Settings"
+  },
+  "actions": {
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "complete": "Mark Complete",
+    "snooze": "Snooze",
+    "hide": "Not Applicable",
+    "getStarted": "Get Started",
+    "next": "Next",
+    "back": "Back",
+    "finish": "Finish"
+  },
+  "onboarding": {
+    "title": "Welcome! Let's set up your profile",
+    "step1Title": "Tell us about yourself",
+    "step1Name": "Your name",
+    "step2Title": "Your home",
+    "step2Address": "Home address (optional)",
+    "step2Features": "Home features",
+    "hasPool": "Swimming pool",
+    "hasFireplace": "Fireplace",
+    "hasSeptic": "Septic system",
+    "hasAC": "Central air conditioning",
+    "hasDeck": "Deck or patio",
+    "step3Title": "Do you have vehicles?",
+    "step3Count": "How many vehicles?",
+    "step4Title": "Choose your maintenance approach",
+    "personaMoneySaver": "Money Saver",
+    "personaMoneySaverDesc": "Only essential maintenance to prevent major failures",
+    "personaBalanced": "Balanced",
+    "personaBalancedDesc": "Standard preventive maintenance schedule",
+    "personaValueMaximizer": "Value Maximizer",
+    "personaValueMaximizerDesc": "Proactive maintenance to maximize home value",
+    "step5Title": "You're all set!",
+    "step5Summary": "You'll have {count} active tasks to start"
+  },
+  "dashboard": {
+    "title": "Your Tasks",
+    "filterAll": "All Tasks",
+    "filterOverdue": "Overdue",
+    "filterThisWeek": "This Week",
+    "filterThisMonth": "This Month",
+    "sectionOverdue": "Overdue",
+    "sectionThisWeek": "Upcoming This Week",
+    "sectionThisMonth": "Upcoming This Month",
+    "sectionFuture": "Future",
+    "emptyOverdue": "No overdue tasks! 🎉",
+    "emptyAll": "No tasks yet. Complete onboarding to get started."
+  },
+  "taskCard": {
+    "dueDate": "Due: {date}",
+    "estimatedTime": "Estimated time: {time}",
+    "estimatedCost": "Est. cost: {cost}",
+    "viewDetails": "View details"
+  },
+  "taskDetail": {
+    "description": "Description",
+    "risk": "Risk if skipped",
+    "estimatedCost": "Estimated cost",
+    "diy": "DIY",
+    "professional": "Professional"
+  },
+  "completeModal": {
+    "title": "Mark Task Complete",
+    "completionDate": "Completion date",
+    "performedBy": "Who did the work?",
+    "performedByMe": "Me",
+    "performedByPartner": "Spouse/Partner",
+    "performedByPro": "Professional",
+    "performedByOther": "Other",
+    "cost": "Cost paid (optional)",
+    "notes": "Notes (optional)",
+    "success": "Task marked complete!"
+  },
+  "snoozeModal": {
+    "title": "Snooze Task",
+    "oneWeek": "Remind me in 1 week",
+    "twoWeeks": "Remind me in 2 weeks",
+    "oneMonth": "Remind me in 1 month",
+    "threeMonths": "Remind me in 3 months",
+    "success": "Task snoozed"
+  },
+  "hideModal": {
+    "title": "Why doesn't this apply?",
+    "reasonNoFeature": "Don't have this feature",
+    "reasonSomeoneElse": "Someone else handles this",
+    "reasonNotRelevant": "Not relevant to my situation",
+    "reasonFutureReno": "Will address during future renovation",
+    "reasonOther": "Other",
+    "success": "Task hidden"
+  },
+  "history": {
+    "title": "Maintenance History",
+    "totalSpent": "Total spent this year",
+    "recentTasks": "Recently completed",
+    "empty": "No history yet. Complete your first task to start tracking!"
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "homeFeatures": "Home Features",
+    "persona": "Maintenance Approach",
+    "hiddenTasks": "Hidden Tasks",
+    "clearData": "Clear All Data"
+  },
+  "categories": {
+    "exterior": "Exterior",
+    "interior": "Interior",
+    "systems": "Systems",
+    "appliances": "Appliances",
+    "vehicle": "Vehicle",
+    "financial": "Financial"
+  },
+  "priorities": {
+    "urgent": "Urgent",
+    "important": "Important",
+    "nice-to-have": "Nice to Have",
+    "optional": "Optional"
+  },
+  "messages": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "success": "Success!",
+    "saveError": "Failed to save. Please try again.",
+    "deleteConfirm": "Are you sure? This will delete all your data."
+  }
+}
