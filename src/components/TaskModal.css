@@ -109,21 +109,23 @@
 
 .btn-complete {
   width: 100%;
-  padding: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
   background: var(--color-success);
-  color: var(--color-background);
+  color: white;
   border: none;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg); /* More rounded */
   font-size: var(--font-size-md);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold); /* Bolder */
   cursor: pointer;
   margin-bottom: var(--space-md);
-  transition: all 0.2s;
+  transition: all var(--transition-base);
+  box-shadow: var(--shadow-md); /* Elevated */
+  letter-spacing: 0.01em;
 }
 
 .btn-complete:hover {
-  opacity: 0.9;
-  transform: translateY(-1px);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg); /* More dramatic lift */
 }
 
 .snooze-buttons {

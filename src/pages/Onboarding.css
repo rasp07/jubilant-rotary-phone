@@ -176,22 +176,43 @@
 .btn-primary,
 .btn-secondary {
   flex: 1;
-  padding: var(--space-md) var(--space-lg);
+  padding: var(--space-md) var(--space-xl); /* More generous padding */
   border: none;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg); /* Rounder for modern look */
   font-size: var(--font-size-md);
-  font-weight: 500;
+  font-weight: var(--font-weight-semibold); /* Bolder text */
   cursor: pointer;
-  transition: all 0.2s;
+  transition: all var(--transition-base);
+  letter-spacing: 0.01em;
 }
 
 .btn-primary {
-  background: var(--color-accent);
+  background: var(--gradient-primary); /* MODERN: Use gradient */
   color: white;
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+}
+
+/* BOLD: Add shimmer effect on hover */
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left var(--transition-slow);
 }
 
 .btn-primary:hover:not(:disabled) {
-  background: var(--color-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-primary:hover:not(:disabled)::before {
+  left: 100%;
 }
 
 .btn-primary:disabled {

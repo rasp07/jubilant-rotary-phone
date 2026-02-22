@@ -76,13 +76,13 @@ function DashboardHeader({ taskCount, onPersonaChange }) {
             onChange={handleThemeChange}
             className="select-control"
           >
-            <option value="light">☀️ Light</option>
-            <option value="dark">🌙 Dark</option>
-            <option value="startrek">🖖 Star Trek</option>
-            <option value="highviz">🔆 High Viz</option>
-            <option value="medieval">⚔️ Medieval</option>
-            <option value="cyberpunk">🤖 Cyberpunk</option>
-            <option value="forest">🌲 Forest</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+            <option value="startrek">Star Trek</option>
+            <option value="highviz">High Viz</option>
+            <option value="medieval">Medieval</option>
+            <option value="cyberpunk">Cyberpunk</option>
+            <option value="forest">Forest</option>
           </select>
         </div>
       </div>

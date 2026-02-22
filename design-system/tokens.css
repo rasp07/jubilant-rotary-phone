@@ -4,14 +4,18 @@
  */
 
 :root {
-  /* Colors - Light theme */
+  /* Colors - Light theme (BOLDER) */
   --color-background: #ffffff;
-  --color-surface: #f5f5f5;
-  --color-text-primary: #1a1a1a;
-  --color-text-secondary: #666666;
-  --color-accent: #0066cc;
-  --color-accent-hover: #0052a3;
-  --color-border: #e0e0e0;
+  --color-surface: #f8f9fa;      /* Slightly warmer */
+  --color-text-primary: #0a0a0a; /* Deeper black */
+  --color-text-secondary: #525252; /* Higher contrast */
+  --color-accent: #0066ff;       /* More vibrant blue */
+  --color-accent-hover: #0052cc;
+  --color-border: #e5e7eb;       /* Cleaner gray */
+
+  /* Modern gradient */
+  --gradient-primary: linear-gradient(135deg, #0066ff 0%, #00a3ff 100%);
+  --gradient-accent: linear-gradient(135deg, var(--color-accent) 0%, #00a3ff 100%);
 
   /* Task Priority Colors */
   --color-urgent: #ef4444;
@@ -38,21 +42,32 @@
   --accent-subtle: rgba(0, 102, 204, 0.05);
   --shadow-color: rgba(0, 0, 0, 0.2);
 
-  /* Spacing scale */
+  /* Spacing scale - MORE GENEROUS */
   --space-xs: 4px;
   --space-sm: 8px;
   --space-md: 16px;
-  --space-lg: 24px;
-  --space-xl: 32px;
-  --space-xxl: 48px;
+  --space-lg: 32px;      /* Increased from 24px */
+  --space-xl: 48px;      /* Increased from 32px */
+  --space-xxl: 64px;     /* Increased from 48px */
+  --space-3xl: 96px;     /* NEW: Extra large spacing */
 
-  /* Typography */
-  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  /* Typography - BOLD & MODERN */
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', sans-serif;
+  --font-family-display: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', sans-serif;
+  --font-family-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', sans-serif;
   --font-size-sm: 0.875rem;
   --font-size-md: 1rem;
-  --font-size-lg: 1.25rem;
-  --font-size-xl: 1.5rem;
-  --font-size-xxl: 2rem;
+  --font-size-lg: 1.375rem;    /* Increased from 1.25rem */
+  --font-size-xl: 1.875rem;    /* Increased from 1.5rem */
+  --font-size-xxl: 2.5rem;     /* Increased from 2rem */
+  --font-size-display: 3.5rem; /* NEW: Hero sizes */
+
+  /* Font weights for hierarchy */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
 
   /* Borders */
   --radius-sm: 4px;
@@ -60,10 +75,19 @@
   --radius-lg: 12px;
   --radius-full: 9999px;
 
-  /* Shadows */
-  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
-  --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
-  --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+  /* Shadows - BOLD & LAYERED */
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+  --shadow-lg: 0 12px 24px rgba(0,0,0,0.12), 0 4px 8px rgba(0,0,0,0.06);
+  --shadow-xl: 0 24px 48px rgba(0,0,0,0.16), 0 8px 16px rgba(0,0,0,0.08);
+
+  /* Modern elevated shadow */
+  --shadow-elevated: 0 20px 40px rgba(0,0,0,0.1), 0 8px 16px rgba(0,0,0,0.06);
+
+  /* Smooth transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 /* Dark Theme */
