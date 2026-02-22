@@ -11,8 +11,12 @@
 
 .header-left h1 {
   font-size: var(--font-size-xxl);
+  font-weight: var(--font-weight-extrabold); /* BOLD: Extra bold heading */
   margin-bottom: var(--space-sm);
   color: var(--color-text-primary);
+  letter-spacing: -0.02em; /* Tight tracking for modern feel */
+  line-height: 1.1;
+  font-family: var(--font-family-display);
 }
 
 .header-left p {

@@ -10,20 +10,11 @@ function TaskCard({ task, onClick }) {
     'optional': 'var(--color-optional)'
   };
 
-  const categoryIcons = {
-    'exterior': '🏠',
-    'interior': '🛋️',
-    'systems': '⚙️',
-    'appliances': '🔌',
-    'vehicle': '🚗',
-    'financial': '💰'
-  };
-
   return (
     <div className="task-card" onClick={onClick}>
       <div className="task-card-header">
         <span className="task-category">
-          {categoryIcons[task.category] || '📋'} {content.categories[task.category]}
+          {content.categories[task.category]}
         </span>
         <span
           className="task-priority"
@@ -39,15 +30,9 @@ function TaskCard({ task, onClick }) {
         Due: {formatDate(task.dueDate)}
       </p>
 
-      {task.estimatedTime && (
-        <p className="task-time">
-          ⏱️ {task.estimatedTime}
-        </p>
-      )}
-
       {task.riskFinancialMin && (
         <p className="task-risk">
-          ⚠️ Risk: ${task.riskFinancialMin.toLocaleString()} - ${task.riskFinancialMax.toLocaleString()}
+          Risk: ${task.riskFinancialMin.toLocaleString()} – ${task.riskFinancialMax.toLocaleString()}
         </p>
       )}
     </div>
